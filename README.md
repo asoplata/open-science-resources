@@ -182,6 +182,7 @@ Contributions are VERY welcome!
 - [Gramene - Ata resource for comparative functional genomics in crops and model plant species](http://www.gramene.org)
 - [H-CUP - Healthcare Cost and Utilization Project](http://www.hcup-us.ahrq.gov/)
 - [Healthdata.gov - US federal government health database](http://www.healthdata.gov/)
+- [Health Vietnam - CC BY 4.0 open-access medical knowledge base, 16 core clinical health calculators (41 total web tools), Remote MCP, and 8-language health guides](https://github.com/healthvietnam/healthvietnam.com)
 - [IDA LONI - Image and Data Archive for neuroscience by Laboratory of Neuro Imaging](https://ida.loni.usc.edu/login.jsp)
 - [ICPSR - Inter-university Consortium for Political and Social Research](https://www.icpsr.umich.edu/icpsrweb/landing.jsp)
 - [iDASH - Integrating Data for Analysis, Anonymization, and Sharing](https://idash.ucsd.edu/)
