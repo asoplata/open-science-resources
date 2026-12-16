@@ -25,7 +25,6 @@ Contributions are VERY welcome!
 
 - Contents:
     - [Meta-resources](#meta-resources)
-    - [Bibliography Management Software](#bibliography-management-software)
     - [Indexing of Publications and Search](#indexing-of-publications-and-search)
     - [Open Code](#open-code)
     - [Open Data Repositories and Services](#open-data-repositories-and-services)
@@ -33,7 +32,7 @@ Contributions are VERY welcome!
     - [Organizations Conferences Communities](#organizations-conferences-communities)
     - [Policy](#policy)
     - [Project Management](#project-management)
-    - [Publishing](#publishing)
+    - [Publishing and Manuscript Writing](#publishing-and-manuscript-writing)
 
 -----------------------------------
 
@@ -45,17 +44,12 @@ Contributions are VERY welcome!
 - [NCBI databases - National Center for Biotechnology Information database list, VERY comprehensive!](http://www.ncbi.nlm.nih.gov/guide/all/)
     - [Entrez Direct - Command-line tools for interacting with these databases](https://www.ncbi.nlm.nih.gov/books/NBK179288/)
 - [NIF - Neuroscience Infomation Framework - Search for EVERY kind of neuroscience data, atlas, software, everything!](https://neuinfo.org//)
+- [OAD - Open Access Directory](http://oad.simmons.edu/oadwiki/Main_Page)
 - [re3data - Registry of Research Data Repositories](http://www.re3data.org/)
 - [SciCrunch - Science resource sharing and searching](https://scicrunch.org/)
 - [SciCrunch Resource Identification Portal - Searches and indexes Research Resource Identifiers (RRIDs) in literature](https://scicrunch.org/resources)
     - For more information: https://www.force11.org/group/resource-identification-initiative
 - [Why Open Research?](http://whyopenresearch.org/)
-
-### Bibliography Management Software
-
-- [Mendeley](https://www.mendeley.com/)
-- [Papers](https://www.readcube.com/papers/)
-- [Zotero](https://www.zotero.org/)
 
 ### Indexing of Publications and Search
 
@@ -317,6 +311,7 @@ Contributions are VERY welcome!
 - [NEON - Open access data and infrastructure for ecology](https://twitter.com/NEON_Sci)
 - [Public Lab - Inexpensive DIY environmental science](https://publiclab.org/)
 - [songbird-code - Community for software related to song bird research](https://groups.google.com/forum/?hl=en#!forum/songbird-code)
+
 ### Policy
 
 - [European Commission Open Science Policy Platform](https://ec.europa.eu/research/openscience/index.cfm?pg=open-science-policy-platform)
@@ -329,23 +324,27 @@ Contributions are VERY welcome!
 - [Synapse](https://www.synapse.org/) built by [Sage Bionetworks](http://sagebionetworks.org/)
 - [Liquid](https://getliquid.io/home)
 
-### Publishing
+### Publishing and Manuscript writing
 
 ##### Journals for Open Science and Open Access
 
 - [arXiv - Famous preprint server for physics, computer science, etc.](https://arxiv.org/)
 - [biorXiv - Preprint server for biology](https://www.biorxiv.org/)
-- [Cofactor - Open access journal selector](http://cofactorscience.com/journal-selector)
-- [DOAJ - Directory of Open Access Journals](https://doaj.org/)
 - [eLife - High-quality journal that's open access](https://elifesciences.org/)
 - [F1000Research](https://f1000research.com/)
-- [Funding for open access article publication](https://github.com/mozillascience/openguides/issues/1)
 - [gitXiv - Preprint server for computer science](http://www.gitxiv.com/)
-- [OAD - Open Access Directory](http://oad.simmons.edu/oadwiki/Main_Page)
 - [PeerJ](https://peerj.com/about/publications/)
 - [psyArXiv - Preprint server for psychology](https://psyarxiv.com/)
 - [ReScience Journal - Journal focused on reproducible computational research
   and replication](http://rescience.github.io/)
+- There are many, many more than this list.
+
+##### Indexing of Journals and Search
+
+- [Cofactor - Open access journal selector](http://cofactorscience.com/journal-selector)
+- [Compass to Publish - online tool for determining if a journal is predatory](https://services.lib.uliege.be/compass-to-publish/)
+- [DOAJ - Directory of Open Access Journals](https://doaj.org/)
+- [JournalCompass - free journal search covering SCI/SSCI journals with Chinese Academy of Sciences (CAS) zones, impact factor, review time, APC and open-access status, and other analytics](https://journalcompass.com/en/)
 
 ##### Manuscript Collaboration
 
@@ -359,3 +358,10 @@ Contributions are VERY welcome!
 
 - [Creative Commons - Choose a License](https://creativecommons.org/choose/)
 - ["Why the CC-BY License?" - Open Access Scholarly Publishers Association](https://oaspa.org/why-cc-by/)
+
+##### Bibliography Management Software
+
+- [Mendeley](https://www.mendeley.com/)
+- [Papers](https://www.readcube.com/papers/)
+- [Zotero](https://www.zotero.org/)
+
