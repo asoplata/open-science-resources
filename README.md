@@ -83,6 +83,7 @@ Contributions are VERY welcome!
 ##### Analysis Tools
 
 - [Bioconductor - R software suite for analyzing high-throughput genomic data](https://www.bioconductor.org/)
+- [Factors16 Open Psychometric Scoring Spec - MIT 163-item public-domain IPIP-16PF specification, zero-dependency TypeScript/Python SDK (Zenodo DOI: 10.5281/zenodo.25292760), and Observed SEM vs. Kelley true-score converter](https://github.com/kverona-ai/factors16-scoring-spec)
 - [Google DataLab](https://cloud.google.com/datalab/)
 - [pandas - Data analysis in Python](https://pandas.pydata.org/)
 - [rOpenSci - Infrastructure for R software tools for scientific data analysis](https://ropensci.org/)
