@@ -46,7 +46,6 @@ Contributions are VERY welcome!
     - [Entrez Direct - Command-line tools for interacting with these databases](https://www.ncbi.nlm.nih.gov/books/NBK179288/)
 - [NIF - Neuroscience Infomation Framework - Search for EVERY kind of neuroscience data, atlas, software, everything!](https://neuinfo.org//)
 - [re3data - Registry of Research Data Repositories](http://www.re3data.org/)
-- [KoreAves — South Korean bird evidence atlas](https://koreaves.com/dataset/) - Free, versioned and source-linked bird-record reference with an evidence manifest and public verification script; not a raw occurrence-data repository.
 - [SciCrunch - Science resource sharing and searching](https://scicrunch.org/)
 - [SciCrunch Resource Identification Portal - Searches and indexes Research Resource Identifiers (RRIDs) in literature](https://scicrunch.org/resources)
     - For more information: https://www.force11.org/group/resource-identification-initiative
@@ -200,6 +199,7 @@ Contributions are VERY welcome!
 - [ITN TrialShare - Immune Tolerance Network clinical trials research portal](https://www.itntrialshare.org/)
 - [KEGG - Kyoto Encyclopedia of Genes and Genomes](http://www.genome.jp/kegg/kegg1.html)
 - [KLoSA - (in Korean) Korean Longitudinal Study of Ageing](http://www.kli.re.kr/kli/)
+- [KoreAves — South Korean bird evidence atlas](https://koreaves.com/dataset/) - Free, versioned and source-linked bird-record reference with an evidence manifest and public verification script; not a raw occurrence-data repository.
 - [LINCS - Library of Integrated Network-based Cellular Signatures](http://www.lincsproject.org/)
 - [Metabolomics Workbench - NIH metabolomics database and toolset](http://www.metabolomicsworkbench.org/)
 - [MHAS - Mexican Health and Aging Study](http://www.mhasweb.org)
