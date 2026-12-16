@@ -73,6 +73,7 @@ Contributions are VERY welcome!
 - [GitHub for Science](https://blog.github.com/2014-05-14-improving-github-for-science/)
 - [SciUnit - Formally validating scientific models against data](https://github.com/scidash/sciunit)
 - [SNM - Scientific Software Network Map, tool for analyzing what software is being used in science](http://scisoft-net-map.isri.cmu.edu/)
+- [ztxexp - Python experiment orchestration, parameter sweeps, and reproducible experiment management](https://github.com/ztxtech/ztxexp)
 
 ##### Analysis Tools
 
