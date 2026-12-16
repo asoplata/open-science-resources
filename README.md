@@ -199,6 +199,7 @@ Contributions are VERY welcome!
 - [ITN TrialShare - Immune Tolerance Network clinical trials research portal](https://www.itntrialshare.org/)
 - [KEGG - Kyoto Encyclopedia of Genes and Genomes](http://www.genome.jp/kegg/kegg1.html)
 - [KLoSA - (in Korean) Korean Longitudinal Study of Ageing](http://www.kli.re.kr/kli/)
+- [KoreAves — South Korean bird evidence atlas](https://koreaves.com/dataset/) - Free, versioned and source-linked bird-record reference with an evidence manifest and public verification script; not a raw occurrence-data repository.
 - [LINCS - Library of Integrated Network-based Cellular Signatures](http://www.lincsproject.org/)
 - [Metabolomics Workbench - NIH metabolomics database and toolset](http://www.metabolomicsworkbench.org/)
 - [MHAS - Mexican Health and Aging Study](http://www.mhasweb.org)
