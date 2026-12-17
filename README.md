@@ -152,6 +152,7 @@ Contributions are VERY welcome!
 - [BGAgenomicsDB - Genomics database for cyanobacterial genomes](http://www.bgagenomics.iicb.res.in/)
 - [BioLINCC - Biologic Specimen and Data Repository Information Coordinating Center](https://biolincc.nhlbi.nih.gov/home/)
 - [BioGRID - Biological General Repository for Interaction Datasets](http://thebiogrid.org/)
+- [Births at full moon in Germany: 4,383 daily counts with moon phase, the method and a null result to recompute (in German)](https://sternzeichenrechner.de/daten/vollmond-geburten)
 - [BrainSlices	- Repository of brain tissue images](https://brainslices.org/)
 - [C-BIG - Biological Imaging and Genetic repository](http://www.mcgill.ca/c-bigneuro/)
 - [CCF - Connectome Coordination Facility, includes Human Connectome Projects](http://www.humanconnectome.org/)
