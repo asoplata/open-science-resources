@@ -147,6 +147,7 @@ Contributions are VERY welcome!
 - [ABIDE - Autism Brain Imaging Data Exchange](http://fcon_1000.projects.nitrc.org/indi/abide/)
 - [AgentFEM Open Science - Computational mechanics datasets, reproducible models, and interactive demonstrations for elasticity, material memory, heat transfer, and flexible structures](https://haoming-luo.github.io/agentfem/)
 - [Allen Brain Atlas Data Portal](http://brain-map.org/)
+- [BaroWatch Barometric Pressure Volatility Dataset - 15-city pressure-drop velocity, 6-hourly MSL timeline, and ISA baseline CSV (CC BY 4.0, Kaggle and GitHub mirrors; standalone web/API dataset)](https://github.com/StoicEnso/barometric-pressure-volatility-dataset)
     - [More detail here](http://www.alleninstitute.org/what-we-do/brain-science/research/products-tools/)
 - [BEI Resource Repository - Catalog of pathogens, disease agents, etc.](https://www.beiresources.org/)
 - [BGAgenomicsDB - Genomics database for cyanobacterial genomes](http://www.bgagenomics.iicb.res.in/)
