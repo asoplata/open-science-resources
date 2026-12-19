@@ -361,6 +361,7 @@ Contributions are VERY welcome!
 
 ##### Bibliography Management Software
 
+- [Alfred Scholar DOI to BibTeX Converter - Free, zero-signup web tool to resolve DOIs, arXiv IDs, and Crossref metadata into verified BibTeX entries](https://www.alfredscholar.com/tools/doi-to-bibtex/)
 - [Mendeley](https://www.mendeley.com/)
 - [Papers](https://www.readcube.com/papers/)
 - [Zotero](https://www.zotero.org/)
