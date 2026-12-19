@@ -192,6 +192,7 @@ Contributions are VERY welcome!
 - [Intermine - Open-source collection of life science data repositories, and software for hosting your own](http://intermine.org/)
 - [IRD - Influenza Research Database](http://www.fludb.org/brc/home.spg?decorator=influenza)
 - [ITN TrialShare - Immune Tolerance Network clinical trials research portal](https://www.itntrialshare.org/)
+- [Japanese Tea Production, Tencha & Export Open Dataset (1926–2026) - 100-year historical CSV/JSON dataset compiled from Japan MAFF Crop Statistics (e-Stat) and MOF Trade Statistics with Frictionless datapackage metadata, CITATION.cff, and reproducible Jupyter/Colab notebooks (CC BY 4.0 / Japan PDL 1.0 compatible)](https://github.com/carrabre/japanese-tea-production-data)
 - [KEGG - Kyoto Encyclopedia of Genes and Genomes](http://www.genome.jp/kegg/kegg1.html)
 - [KLoSA - (in Korean) Korean Longitudinal Study of Ageing](http://www.kli.re.kr/kli/)
 - [KoreAves - Free, versioned and source-linked South Korean bird-record reference with an evidence manifest and public verification script; not a raw occurrence-data repository](https://koreaves.com/dataset/)
