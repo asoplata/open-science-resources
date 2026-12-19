@@ -147,6 +147,7 @@ Contributions are VERY welcome!
 - [ABIDE - Autism Brain Imaging Data Exchange](http://fcon_1000.projects.nitrc.org/indi/abide/)
 - [AgentFEM Open Science - Computational mechanics datasets, reproducible models, and interactive demonstrations for elasticity, material memory, heat transfer, and flexible structures](https://haoming-luo.github.io/agentfem/)
 - [Allen Brain Atlas Data Portal](http://brain-map.org/)
+- [AuroraOval Solar Cycle 25 Clear-Sky Dataset - Monthly NOAA SWPC Kp and ERA5 cloud-cover dataset across 8 Arctic hubs (Jan 2024 to Nov 2026, CC BY 4.0 CSV, Kaggle and GitHub mirrors)](https://auroraoval.com/studies/solar-cycle-25-26-clear-sky-aurora-odds)
     - [More detail here](http://www.alleninstitute.org/what-we-do/brain-science/research/products-tools/)
 - [BEI Resource Repository - Catalog of pathogens, disease agents, etc.](https://www.beiresources.org/)
 - [BGAgenomicsDB - Genomics database for cyanobacterial genomes](http://www.bgagenomics.iicb.res.in/)
