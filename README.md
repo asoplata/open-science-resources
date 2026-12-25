@@ -46,6 +46,7 @@ Contributions are VERY welcome!
 - [NIF - Neuroscience Infomation Framework - Search for EVERY kind of neuroscience data, atlas, software, everything!](https://neuinfo.org//)
 - [OAD - Open Access Directory](http://oad.simmons.edu/oadwiki/Main_Page)
 - [re3data - Registry of Research Data Repositories](http://www.re3data.org/)
+- [Labweave - Open US and European research core facility prices, lab comparator, and CC BY 4.0 rate datasets](https://labweave.co/labs/compare)
 - [SciCrunch - Science resource sharing and searching](https://scicrunch.org/)
 - [SciCrunch Resource Identification Portal - Searches and indexes Research Resource Identifiers (RRIDs) in literature](https://scicrunch.org/resources)
     - For more information: https://www.force11.org/group/resource-identification-initiative
