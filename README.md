@@ -41,12 +41,12 @@ Contributions are VERY welcome!
 - [Connected Researchers - Digital tools for researchers](http://connectedresearchers.com/online-tools-for-researchers/#dataandcode)
 - [Glossary of Open Research Terms](https://figshare.com/articles/Open_Research_Glossary/1482094)
 - [GRID - Global Research Identifier Database](https://grid.ac/)
+- [Labweave - Published prices of US and European university core facilities, side by side, with an open dataset (CC BY 4.0)](https://labweave.co/labs/market-rates)
 - [NCBI databases - National Center for Biotechnology Information database list, VERY comprehensive!](http://www.ncbi.nlm.nih.gov/guide/all/)
     - [Entrez Direct - Command-line tools for interacting with these databases](https://www.ncbi.nlm.nih.gov/books/NBK179288/)
 - [NIF - Neuroscience Infomation Framework - Search for EVERY kind of neuroscience data, atlas, software, everything!](https://neuinfo.org//)
 - [OAD - Open Access Directory](http://oad.simmons.edu/oadwiki/Main_Page)
 - [re3data - Registry of Research Data Repositories](http://www.re3data.org/)
-- [Labweave - Open US and European research core facility prices, lab comparator, and CC BY 4.0 rate datasets](https://labweave.co/labs/compare)
 - [SciCrunch - Science resource sharing and searching](https://scicrunch.org/)
 - [SciCrunch Resource Identification Portal - Searches and indexes Research Resource Identifiers (RRIDs) in literature](https://scicrunch.org/resources)
     - For more information: https://www.force11.org/group/resource-identification-initiative
