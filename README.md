@@ -41,6 +41,7 @@ Contributions are VERY welcome!
 - [Connected Researchers - Digital tools for researchers](http://connectedresearchers.com/online-tools-for-researchers/#dataandcode)
 - [Glossary of Open Research Terms](https://figshare.com/articles/Open_Research_Glossary/1482094)
 - [GRID - Global Research Identifier Database](https://grid.ac/)
+- [Labweave - Published prices of US and European university core facilities, side by side, with an open dataset (CC BY 4.0)](https://labweave.co/labs/market-rates)
 - [NCBI databases - National Center for Biotechnology Information database list, VERY comprehensive!](http://www.ncbi.nlm.nih.gov/guide/all/)
     - [Entrez Direct - Command-line tools for interacting with these databases](https://www.ncbi.nlm.nih.gov/books/NBK179288/)
 - [NIF - Neuroscience Infomation Framework - Search for EVERY kind of neuroscience data, atlas, software, everything!](https://neuinfo.org//)
