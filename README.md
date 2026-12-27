@@ -353,6 +353,7 @@ Contributions are VERY welcome!
 - [Overleaf](https://www.overleaf.com/)
 - [ShareLatex](https://www.sharelatex.com/)
 - [Curvenote](https://curvenote.com/)
+- [LaTeX Preflight - VS Code and Cursor extension for local pre-submission checks of the current .tex file: broken cross-references, missing figures, and leftover TODO markers](https://open-vsx.org/extension/draftledger/latex-preflight), product details on [Draft & Ledger](https://draftledger.store/products/latex-preflight)
 
 ##### Manuscript Licensing
 
