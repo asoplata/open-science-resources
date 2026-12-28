@@ -73,6 +73,7 @@ Contributions are VERY welcome!
 - [GitHub for Science](https://blog.github.com/2014-05-14-improving-github-for-science/)
 - [SciUnit - Formally validating scientific models against data](https://github.com/scidash/sciunit)
 - [SNM - Scientific Software Network Map, tool for analyzing what software is being used in science](http://scisoft-net-map.isri.cmu.edu/)
+- [Thesis Statistics Validation Suite](https://github.com/MUHAMMAD-JI/thesis-statistics-validation-suite) - Open test datasets, Python reference outputs (scipy, statsmodels, pingouin) and a validation script for common thesis statistics; data archived on Zenodo (doi.org/10.5281/zenodo.25574980)
 
 ##### Analysis Tools
 
