@@ -361,6 +361,7 @@ Contributions are VERY welcome!
 
 ##### Bibliography Management Software
 
+- [CiteGuard](https://github.com/hakuitachi/citeguard) - MIT-licensed browser extension (Chrome, Firefox, Edge; installed from GitHub releases) that audits BibTeX entries against Crossref and OpenAlex, flagging retracted papers, DOIs that do not resolve or do not match the entry, and arXiv preprints with a published version. Free tier with a daily audit limit; optional paid Pro.
 - [Mendeley](https://www.mendeley.com/)
 - [Papers](https://www.readcube.com/papers/)
 - [Zotero](https://www.zotero.org/)
