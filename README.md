@@ -189,7 +189,7 @@ Contributions are VERY welcome!
 - [IHEC - International Human Epigenome Consortium Data Portal](http://epigenomesportal.ca/ihec/)
 - [ImmPort - Immunology Database and Analysis Portal](http://www.immport.org/immport-open/public/home/home)
 - [India Election Results Open Data (ChunavUpdate.com) - 107 CC BY 4.0 JSON datasets and CSV tables from official ECI & SEC records (1951–2026)](https://chunavupdate.com/en/open-data/) ([GitHub](https://github.com/chunavupdate/india-election-results-open-data), [Zenodo DOI](https://doi.org/10.5281/zenodo.25494139), [Figshare DOI](https://doi.org/10.6084/m9.figshare.35501458))
-- - [InterLex - Lexicon of biomedical terms (formerly NeuroLex)](https://scicrunch.org/scicrunch/interlex/dashboard)
+- [InterLex - Lexicon of biomedical terms (formerly NeuroLex)](https://scicrunch.org/scicrunch/interlex/dashboard)
 - [Intermine - Open-source collection of life science data repositories, and software for hosting your own](http://intermine.org/)
 - [IRD - Influenza Research Database](http://www.fludb.org/brc/home.spg?decorator=influenza)
 - [ITN TrialShare - Immune Tolerance Network clinical trials research portal](https://www.itntrialshare.org/)
