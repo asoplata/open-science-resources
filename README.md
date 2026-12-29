@@ -226,6 +226,7 @@ Contributions are VERY welcome!
 - [PPMI - Parkinson's Progression Markers Initiative](http://www.ppmi-info.org/)
 - [PeptideAtlas - Compendium of peptides from proteomics](http://www.peptideatlas.org/)
 - [PhenoExplorer - Search engine for phenotype identification in dbGaP database](http://phenoexplorer.org/)
+- [PoreLab INCI Reference Dataset (2026) - Open MIT-licensed CSV of 912 canonical cosmetic INCI ingredients (comedogenic 0-5 ratings, Malassezia triggers, pregnancy flags) plus a 100-product audit benchmark](https://github.com/victorjones2027/inci-comedogenic-parser)
 - [PsychFileDrawer - Repository of psychology replication reports](http://psychfiledrawer.org)
 - [PubChem chemical database](http://pubchem.ncbi.nlm.nih.gov/)
 - [RCSB PDB - Research Collaboration for Structural Bioinformatics Protein Data Bank](http://www.rcsb.org/pdb/home/home.do)
