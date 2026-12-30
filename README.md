@@ -68,6 +68,7 @@ Contributions are VERY welcome!
 
 - [Awesome Pipeline - List of pipeline, HPC, and scientific software](https://github.com/pditommaso/awesome-pipeline)
 - [Bonsai - Experimental pipeline control, includes video analysis and control of experimental setups](http://www.open-ephys.org/bonsai/)
+- [DOPSYCHO - Free zero-signup browser behavioral experiment demos (Stroop, Reaction Time, 2-Back) with trial-level CSV export and open R/Python QA scripts](https://www.dopsycho.com/demos/stroop-test-online)
 - [Full-stack Science](http://billmills.github.io/blog/full-stack)
 - [Funding research software development](https://www.software.ac.uk/how-fund-research-software-development)
 - [GitHub for Science](https://blog.github.com/2014-05-14-improving-github-for-science/)
