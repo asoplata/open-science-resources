@@ -363,5 +363,6 @@ Contributions are VERY welcome!
 
 - [Mendeley](https://www.mendeley.com/)
 - [Papers](https://www.readcube.com/papers/)
+- [Protomatter: checks pasted DOIs and PMIDs against Crossref and Europe PMC for official retractions, expressions of concern and corrections](https://atavacron.com/protomatter/references/)
 - [Zotero](https://www.zotero.org/)
 
